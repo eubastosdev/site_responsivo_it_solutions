@@ -230,9 +230,12 @@ a {
 }
 
 .gallery-image {
-    display: inline-block;
-    width: 540px;
-    height: 360px;
+    display: block;
+    width: 100%;
+    max-width: 540px;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
     border-radius: 5px;
 }
 

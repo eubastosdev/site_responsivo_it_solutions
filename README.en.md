@@ -49,8 +49,6 @@ img/              Photos and logos
 
 ## Next steps
 
-- [ ] Make the gallery images flexible (they are fixed at 540 px and overflow on smaller monitors)
-- [ ] Fill in the images' alternative text
 - [ ] Replace the jQuery animation with `scroll-behavior: smooth`
 
 ## Credits

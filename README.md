@@ -49,8 +49,6 @@ img/              Fotos e logotipos
 
 ## Próximos passos
 
-- [ ] Deixar as imagens da galeria com largura flexível (hoje têm 540 px fixos e passam da tela em monitores menores)
-- [ ] Preencher os textos alternativos das imagens
 - [ ] Trocar a animação do jQuery por `scroll-behavior: smooth`
 
 ## Créditos
