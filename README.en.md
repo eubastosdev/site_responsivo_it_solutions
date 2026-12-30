@@ -10,7 +10,7 @@ This is a study project, built while following a video class by **Felipe Rocha**
 
 ## What is on the page
 
-- A menu that smooth-scrolls to each section and turns translucent as you move down the page
+- A menu that smooth-scrolls to the top, clients and gallery sections, and turns translucent as you move down the page
 - A hero section with a background image and button
 - Clients, services, product and testimonials sections
 - An image gallery in a grid

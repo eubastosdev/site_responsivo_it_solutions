@@ -10,7 +10,7 @@ Projeto de estudo, desenvolvido acompanhando uma videoaula de **Felipe Rocha**, 
 
 ## O que tem na página
 
-- Menu que leva a cada seção com rolagem suave e fica translúcido ao descer a página
+- Menu com rolagem suave até o início, os clientes e a galeria, que fica translúcido ao descer a página
 - Destaque com imagem de fundo e botão
 - Seções de clientes, serviços, produto e depoimentos
 - Galeria de imagens em grade
